@@ -1,4 +1,4 @@
-# Welcome to the Confidential Computing Consortium wiki!
+Welcome to the Confidential Computing Consortium wiki!
 
 ## Getting Started
 
