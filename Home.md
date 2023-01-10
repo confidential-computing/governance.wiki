@@ -4,7 +4,7 @@ Welcome to the Confidential Computing Consortium wiki!
 
 ## Growing the Community
 
-## Projects/SIG Messaging Services
+## Project/SIG Messaging Services
 
 Enarx - https://chat.enarx.dev
 
