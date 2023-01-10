@@ -3,3 +3,15 @@ Welcome to the Confidential Computing Consortium wiki!
 ## Getting Started
 
 ## Growing the Community
+
+## Projects/SIG Messaging Services
+
+Enarx - https://chat.enarx.dev
+Gramine - 
+Keystone - 
+Occlum - 
+Open Enclave SDK - 
+Veracruz - 
+Veraison - 
+Attestation - https://confidentialcomputing.slack.com #attestation
+GRC - https://confidentialcomputing.slack.com #grc
