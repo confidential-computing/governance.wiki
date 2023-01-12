@@ -18,7 +18,7 @@ Open Enclave SDK -
 
 Veracruz - 
 
-Veraison - 
+Veraison - https://veraison.zulipchat.com/
 
 Attestation - https://confidentialcomputing.slack.com #attestation
 
