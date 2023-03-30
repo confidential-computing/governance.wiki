@@ -8,7 +8,7 @@ Welcome to the Confidential Computing Consortium wiki!
 
 Enarx - https://chat.enarx.dev
 
-Gramine - 
+Gramine - https://gitter.im/gramineproject/community
 
 Keystone - 
 
